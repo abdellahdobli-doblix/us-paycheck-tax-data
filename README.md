@@ -16,6 +16,8 @@ Column definitions, versions and sources are in [datapackage.json](datapackage.j
 The latest version of every file is always at https://dolidob.com/data/.
 Also on [Kaggle](https://www.kaggle.com/datasets/dobliabdellah/us-take-home-pay-and-local-income-tax-rates-2026) and [Hugging Face](https://huggingface.co/datasets/didox33/us-take-home-pay-2026).
 
+Example analysis: [Which US State Lets You Keep the Most Pay 2026](https://www.kaggle.com/code/dobliabdellah/which-us-state-lets-you-keep-the-most-pay-2026) (Kaggle notebook, also in `notebooks/`).
+
 ## License and credit
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit with a link:
