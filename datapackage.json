@@ -3,8 +3,8 @@
   "title": "Dolidob U.S. paycheck and tax data",
   "description": "Take-home pay by state and salary, Ohio municipal income tax rates and federal tax brackets, from the data behind the dolidob.com calculators. Every official figure is checked against its government source.",
   "homepage": "https://dolidob.com/data/",
-  "version": "2026-11-23",
-  "created": "2026-11-23",
+  "version": "2026-12-13",
+  "created": "2026-12-13",
   "licenses": [
     {
       "name": "CC-BY-4.0",
@@ -219,6 +219,96 @@
             "name": "take_home_per_biweekly_paycheck",
             "type": "number",
             "description": "take_home_pay divided by 26"
+          }
+        ]
+      }
+    },
+    {
+      "name": "take-home-pay-federal-2027",
+      "title": "U.S. take-home pay before state tax, 2027",
+      "path": "https://dolidob.com/data/take-home-pay-federal-2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "version": "2027.1",
+      "updated": "2026-12-13",
+      "description": "2027 federal income tax, Social Security, Medicare and take-home pay before state and local tax, for single, married filing jointly (spouse with no wages) and head of household filers, salaries from $30,000 to $250,000 in $5,000 steps. Paid every two weeks, no 401(k) or pre-tax benefits, standard deduction. Also the federal income tax withheld per biweekly paycheck under IRS Publication 15-T (2027), for a 2020 or later Form W-4 with the Step 2 box not checked and nothing in Steps 3 and 4. State tax is not included because 2027 state figures are not yet verified.",
+      "sources": [
+        {
+          "title": "IRS Rev. Proc. 2026-35 (2027 federal brackets and standard deduction)",
+          "path": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf"
+        },
+        {
+          "title": "IRS Publication 15-T (2027), Federal Income Tax Withholding Methods",
+          "path": "https://www.irs.gov/pub/irs-pdf/p15t.pdf"
+        },
+        {
+          "title": "SSA, 2027 Social Security wage base",
+          "path": "https://www.ssa.gov/cola/"
+        },
+        {
+          "title": "Official figures used, each with its government source",
+          "path": "https://dolidob.com/figures/"
+        }
+      ],
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "citation": "Dolidob, \"U.S. take-home pay before state tax, 2027\" (version 2027.1, updated 2026-12-13), https://dolidob.com/data/take-home-pay-federal-2027.csv. Licensed under CC BY 4.0.",
+      "schema": {
+        "fields": [
+          {
+            "name": "tax_year",
+            "type": "integer",
+            "description": "Tax year of the figures"
+          },
+          {
+            "name": "filing_status",
+            "type": "string",
+            "description": "single, married_joint (spouse with no wages) or head_of_household"
+          },
+          {
+            "name": "salary",
+            "type": "integer",
+            "description": "Gross yearly salary, US dollars"
+          },
+          {
+            "name": "federal_income_tax",
+            "type": "number",
+            "description": "Yearly federal income tax, standard deduction, no credits"
+          },
+          {
+            "name": "social_security",
+            "type": "number",
+            "description": "Yearly employee Social Security tax (6.2% up to the wage base)"
+          },
+          {
+            "name": "medicare",
+            "type": "number",
+            "description": "Yearly employee Medicare tax, including Additional Medicare Tax"
+          },
+          {
+            "name": "total_federal_taxes",
+            "type": "number",
+            "description": "federal_income_tax + social_security + medicare"
+          },
+          {
+            "name": "take_home_before_state_tax",
+            "type": "number",
+            "description": "salary minus total_federal_taxes"
+          },
+          {
+            "name": "take_home_per_biweekly_paycheck_before_state_tax",
+            "type": "number",
+            "description": "take_home_before_state_tax divided by 26"
+          },
+          {
+            "name": "federal_withholding_per_biweekly_paycheck",
+            "type": "number",
+            "description": "Federal income tax withheld from each biweekly paycheck under the Pub 15-T (2027) annual percentage method"
           }
         ]
       }
